@@ -1,0 +1,61 @@
+@import 'tailwindcss';
+
+/* ------------------------------------------------------------------ */
+/*  WEWA × AS-BUILT design tokens — single source of truth             */
+/*  WEWA owns color and texture; AS-BUILT owns scale and timing.       */
+/* ------------------------------------------------------------------ */
+
+@theme {
+  /* palette */
+  --color-laterite: #120e0b; /* background — warm near-black */
+  --color-sandstone: #eae3d3; /* primary text */
+  --color-brass: #c9a24b; /* accent — hairlines, ticks, active states only */
+  --color-rain: #5e7480; /* secondary text, dim linework */
+  --color-earth: #1c1612; /* raised surfaces, glass tint */
+
+  /* type */
+  --font-display: 'Zodiak', ui-serif, Georgia, serif;
+  --font-body: 'Ranade', ui-sans-serif, system-ui, sans-serif;
+
+  /* type scale (locked) */
+  --text-2xs: 0.8125rem; /* 13 — drawing furniture, kickers */
+  --text-2xs--line-height: 1.4;
+  --text-xs: 0.9375rem; /* 15 */
+  --text-xs--line-height: 1.5;
+  --text-base: 1.0625rem; /* 17 — body */
+  --text-base--line-height: 1.65;
+  --text-lg: 1.3125rem; /* 21 — lede */
+  --text-lg--line-height: 1.55;
+  --text-xl: 1.75rem; /* 28 */
+  --text-xl--line-height: 1.35;
+  --text-2xl: 2.375rem; /* 38 */
+  --text-2xl--line-height: 1.2;
+  --text-3xl: 3.25rem; /* 52 — sheet titles */
+  --text-3xl--line-height: 1.1;
+  --text-4xl: 4.5rem; /* 72 — section statements */
+  --text-4xl--line-height: 1.05;
+  --text-hero: clamp(3.5rem, 10.5vw + 0.75rem, 10rem); /* ~58 @390 → 160 — the name */
+  --text-hero--line-height: 0.95;
+
+  /* radius */
+  --radius-ui: 12px;
+  --radius-card: 20px;
+}
+
+:root {
+  /* motion tokens — "water through engineered channels"            */
+  /* organic easing, but everything arrives exactly on grid          */
+  --ease-settle: cubic-bezier(0.22, 1, 0.36, 1); /* entrances */
+  --ease-drain: cubic-bezier(0.55, 0, 1, 0.45); /* exits — always faster */
+  --ease-sluice: cubic-bezier(0.32, 0.72, 0, 1); /* drawers, overlays */
+
+  --dur-ripple: 200ms; /* hovers, micro */
+  --dur-settle: 420ms; /* UI entrances */
+  --dur-drain: 280ms; /* exits */
+  --dur-sluice: 600ms; /* drawers, nav overlay */
+  --dur-monsoon: 1200ms; /* hero / cinematic only */
+
+  /* glass (per CLAUDE.md, tinted toward Wet Earth) */
+  --glass-bg: color-mix(in srgb, var(--color-earth) 60%, transparent);
+  --glass-border: rgb(255 255 255 / 0.1);
+}

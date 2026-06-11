@@ -1,0 +1,45 @@
+@import './tokens.css';
+
+html {
+  scroll-behavior: auto; /* Lenis owns scrolling */
+}
+
+body {
+  @apply bg-laterite text-sandstone font-body text-base antialiased;
+  min-height: 100dvh;
+  overflow-x: clip;
+}
+
+::selection {
+  background: var(--color-brass);
+  color: var(--color-laterite);
+}
+
+:focus-visible {
+  outline: 1px solid var(--color-brass);
+  outline-offset: 3px;
+}
+
+@layer components {
+  /* drawing furniture — tracked small caps used for kickers, labels, nav */
+  .furniture {
+    @apply font-body text-2xs font-medium uppercase;
+    letter-spacing: 0.18em;
+  }
+
+  /* full-width brass hairline marking a section seam (a "channel") */
+  .seam {
+    height: 1px;
+    background: color-mix(in srgb, var(--color-brass) 20%, transparent);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
