@@ -16,8 +16,14 @@ export default function App() {
 
   return (
     <div id="top">
+      <a
+        href="#main"
+        className="furniture sr-only z-50 rounded-[var(--radius-ui)] bg-earth px-4 py-3 text-sandstone focus:not-sr-only focus:fixed focus:left-5 focus:top-5"
+      >
+        Skip to content
+      </a>
       <Nav />
-      <main>
+      <main id="main">
         {/* hero shell — SEC 01, replaced by the particle hero in step 2 */}
         <section className="relative flex min-h-dvh flex-col justify-end">
           <div className="mx-auto w-full max-w-[1440px] px-5 pb-20 md:px-16">

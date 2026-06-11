@@ -8,13 +8,18 @@ const LINKS = [
 export function Nav() {
   return (
     <header className="fixed inset-x-0 top-0 z-40">
+      {/* scrim — keeps nav legible over any scroll position */}
+      <div
+        aria-hidden
+        className="pointer-events-none absolute inset-x-0 top-0 h-24 bg-linear-to-b from-laterite/90 via-laterite/50 to-transparent"
+      />
       <nav
         aria-label="Primary"
         className="mx-auto flex max-w-[1440px] items-center justify-between px-5 py-6 md:px-16"
       >
         <a
           href="#top"
-          className="furniture py-2 text-sandstone max-md:text-[11px] max-md:tracking-[0.12em]"
+          className="furniture relative py-3 text-sandstone max-md:text-[11px] max-md:tracking-[0.12em]"
         >
           Pavithiran
         </a>
@@ -23,7 +28,7 @@ export function Nav() {
             <li key={link.href}>
               <a
                 href={link.href}
-                className="furniture group relative inline-block py-2 text-rain transition-colors duration-[var(--dur-ripple)] hover:text-sandstone max-md:text-[11px] max-md:tracking-[0.12em]"
+                className="furniture group relative inline-block py-3 text-mist transition-colors duration-[var(--dur-ripple)] hover:text-sandstone max-md:text-[11px] max-md:tracking-[0.12em]"
               >
                 {/* brass tick — the drawing-furniture active marker */}
                 <span

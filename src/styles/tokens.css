@@ -10,7 +10,8 @@
   --color-laterite: #120e0b; /* background — warm near-black */
   --color-sandstone: #eae3d3; /* primary text */
   --color-brass: #c9a24b; /* accent — hairlines, ticks, active states only */
-  --color-rain: #5e7480; /* secondary text, dim linework */
+  --color-rain: #5e7480; /* dim linework, ghost titles — NOT small text (3.8:1) */
+  --color-mist: #8fa6b2; /* small secondary text — 7:1 on laterite */
   --color-earth: #1c1612; /* raised surfaces, glass tint */
 
   /* type */
